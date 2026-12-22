@@ -9,3 +9,9 @@ altair
 pillow
 pandas
 firebase-admin
+streamlit
+ultralytics
+opencv-python-headless
+numpy
+pandas
+Pillow
