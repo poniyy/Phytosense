@@ -1,0 +1,1 @@
+Copy your trained model here as best.pt (from Drive: okra_yolo_runs/train/weights/best.pt).
