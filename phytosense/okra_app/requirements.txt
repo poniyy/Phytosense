@@ -1,17 +1,18 @@
-# CPU-only PyTorch keeps the install small enough for free hosting
+
+# CPU-only PyTorch
 --extra-index-url https://download.pytorch.org/whl/cpu
+
 torch
 torchvision
 ultralytics
 opencv-python-headless
+
+# Streamlit application
 streamlit>=1.43
 altair
 pillow
 pandas
-firebase-admin
-streamlit
-ultralytics
-opencv-python-headless
 numpy
-pandas
-Pillow
+
+# Firebase
+firebase-admin
